@@ -21,7 +21,7 @@
 **Claude Code(ターミナル版)の場合**
 
 ```
-/plugin marketplace add OWNER/asakan
+/plugin marketplace add Ayuu-724/asakan
 ```
 
 ```
@@ -30,7 +30,7 @@
 
 **Cowork・claude.ai の場合**
 
-「カスタマイズ」→「プラグイン」→「追加」→「マーケットプレイスを追加」で `OWNER/asakan` と入力し、一覧から asakan を追加します。
+「カスタマイズ」→「プラグイン」→「追加」→「マーケットプレイスを追加」で `Ayuu-724/asakan` と入力し、一覧から asakan を追加します。
 
 ### 2. セットアップ
 
@@ -77,7 +77,7 @@ Claude デスクトップ版では、セットアップの最後に毎朝の自�
 
 「自社の業界に合わせた欄にしたい」「社内の決まった時刻に、決まった人たちへ届けたい」「競合や取引先の動きを毎朝まとめたい」といった調整や、導入のお手伝いを承っています。
 
-お問い合わせ:CONTACT
+お問い合わせ:X の [@fvmTMduXEy89892](https://x.com/fvmTMduXEy89892) まで、DM でご連絡ください。
 
 ## 開発者向け
 

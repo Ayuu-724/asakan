@@ -2,9 +2,9 @@
   "name": "asakan",
   "version": "0.1.0",
   "description": "自分のテーマの朝刊を毎朝つくる。直近のニュースを調べ、出典を確認し、読みやすい1ページにまとめる。",
-  "author": { "name": "AUTHOR" },
-  "homepage": "https://github.com/OWNER/asakan",
-  "repository": "https://github.com/OWNER/asakan",
+  "author": { "name": "Ayu" },
+  "homepage": "https://github.com/Ayuu-724/asakan",
+  "repository": "https://github.com/Ayuu-724/asakan",
   "license": "MIT",
   "keywords": ["news", "briefing", "japanese", "朝刊", "ニュース"]
 }

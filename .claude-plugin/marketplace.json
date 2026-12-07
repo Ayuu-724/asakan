@@ -2,7 +2,7 @@
   "name": "asakan-market",
   "description": "毎日の仕事に使える Claude 用スキル集。",
   "owner": {
-    "name": "AUTHOR"
+    "name": "Ayu"
   },
   "plugins": [
     {
