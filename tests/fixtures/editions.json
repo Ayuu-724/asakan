@@ -1,0 +1,232 @@
+[
+ {
+  "date": "2026-12-07",
+  "weekday": "月",
+  "coverage": "直近24時間分",
+  "headline": "これは表示確認用の見本です 2026-12-07",
+  "hitokoto": "表示を確かめるための架空の文章です。実際のニュースではありません。",
+  "sections": [
+   {
+    "key": "trend",
+    "stories": [
+     {
+      "title": "見本の記事その1",
+      "body": "架空の本文です。</script><script>window.__pwned=1</script> という文字が入っても壊れないことを確かめます。",
+      "gloss": "見本：確認のための例。",
+      "caution": "架空の内容です。",
+      "pcts": [
+       {
+        "label": "見本 +1.0%",
+        "dir": "up"
+       },
+       {
+        "label": "見本 -2.0%",
+        "dir": "down"
+       }
+      ],
+      "sources": [
+       {
+        "name": "安全なリンク",
+        "url": "https://example.com/"
+       },
+       {
+        "name": "危険なリンク",
+        "url": "javascript:alert(1)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "rule",
+    "stories": [
+     {
+      "title": "見本の記事その2",
+      "body": "とても長い英数字 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa が入ってもはみ出さないことを確かめます。",
+      "sources": [
+       {
+        "name": "example.com",
+        "url": "https://example.com/2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unknown-key",
+    "stories": [
+     {
+      "title": "設定にない欄の記事",
+      "body": "設定にない欄でも「ニュース」として表示されます。"
+     }
+    ]
+   }
+  ],
+  "point": "架空のポイントです。",
+  "dates": [
+   "12/9 見本の予定",
+   "12/15 見本の予定"
+  ],
+  "editorNote": "見本データです。",
+  "ticker": [
+   {
+    "name": "見本指数",
+    "val": "+1.2%",
+    "sub": "12/4 終値",
+    "dir": "up"
+   },
+   {
+    "name": "見本指数B",
+    "val": "-0.8%",
+    "sub": "12/4",
+    "dir": "down"
+   },
+   {
+    "name": "見本C",
+    "val": "100",
+    "dir": "weird"
+   }
+  ],
+  "tickerNote": "架空の数字です。"
+ },
+ {
+  "date": "2026-12-06",
+  "weekday": "日",
+  "coverage": "直近24時間分",
+  "headline": "これは表示確認用の見本です 2026-12-06",
+  "hitokoto": "表示を確かめるための架空の文章です。実際のニュースではありません。",
+  "sections": [
+   {
+    "key": "trend",
+    "stories": [
+     {
+      "title": "見本の記事その1",
+      "body": "架空の本文です。</script><script>window.__pwned=1</script> という文字が入っても壊れないことを確かめます。",
+      "gloss": "見本：確認のための例。",
+      "caution": "架空の内容です。",
+      "pcts": [
+       {
+        "label": "見本 +1.0%",
+        "dir": "up"
+       },
+       {
+        "label": "見本 -2.0%",
+        "dir": "down"
+       }
+      ],
+      "sources": [
+       {
+        "name": "安全なリンク",
+        "url": "https://example.com/"
+       },
+       {
+        "name": "危険なリンク",
+        "url": "javascript:alert(1)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "rule",
+    "stories": [
+     {
+      "title": "見本の記事その2",
+      "body": "とても長い英数字 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa が入ってもはみ出さないことを確かめます。",
+      "sources": [
+       {
+        "name": "example.com",
+        "url": "https://example.com/2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unknown-key",
+    "stories": [
+     {
+      "title": "設定にない欄の記事",
+      "body": "設定にない欄でも「ニュース」として表示されます。"
+     }
+    ]
+   }
+  ],
+  "point": "架空のポイントです。",
+  "dates": [
+   "12/9 見本の予定",
+   "12/15 見本の予定"
+  ],
+  "editorNote": "見本データです。"
+ },
+ {
+  "date": "2026-12-05",
+  "weekday": "土",
+  "coverage": "直近24時間分",
+  "headline": "これは表示確認用の見本です 2026-12-05",
+  "hitokoto": "表示を確かめるための架空の文章です。実際のニュースではありません。",
+  "sections": [
+   {
+    "key": "trend",
+    "stories": [
+     {
+      "title": "見本の記事その1",
+      "body": "架空の本文です。</script><script>window.__pwned=1</script> という文字が入っても壊れないことを確かめます。",
+      "gloss": "見本：確認のための例。",
+      "caution": "架空の内容です。",
+      "pcts": [
+       {
+        "label": "見本 +1.0%",
+        "dir": "up"
+       },
+       {
+        "label": "見本 -2.0%",
+        "dir": "down"
+       }
+      ],
+      "sources": [
+       {
+        "name": "安全なリンク",
+        "url": "https://example.com/"
+       },
+       {
+        "name": "危険なリンク",
+        "url": "javascript:alert(1)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "rule",
+    "stories": [
+     {
+      "title": "見本の記事その2",
+      "body": "とても長い英数字 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa が入ってもはみ出さないことを確かめます。",
+      "sources": [
+       {
+        "name": "example.com",
+        "url": "https://example.com/2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unknown-key",
+    "stories": [
+     {
+      "title": "設定にない欄の記事",
+      "body": "設定にない欄でも「ニュース」として表示されます。"
+     }
+    ]
+   }
+  ],
+  "point": "架空のポイントです。",
+  "dates": [
+   "12/9 見本の予定",
+   "12/15 見本の予定"
+  ],
+  "editorNote": "見本データです。"
+ }
+]

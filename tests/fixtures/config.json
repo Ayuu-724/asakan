@@ -1,0 +1,20 @@
+{
+ "title": "見本の朝刊",
+ "theme": "見本",
+ "sections": [
+  {
+   "key": "trend",
+   "chip": "TREND",
+   "title": "業界の動き"
+  },
+  {
+   "key": "rule",
+   "chip": "RULE",
+   "title": "制度・ルール"
+  }
+ ],
+ "indicators": [
+  "見本指数"
+ ],
+ "time": "08:00"
+}

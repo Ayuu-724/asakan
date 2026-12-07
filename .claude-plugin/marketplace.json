@@ -1,0 +1,11 @@
+{
+  "name": "asakan-market",
+  "owner": { "name": "AUTHOR" },
+  "plugins": [
+    {
+      "name": "asakan",
+      "source": "./",
+      "description": "自分のテーマの朝刊を毎朝つくる。直近のニュースを調べ、出典を確認し、読みやすい1ページにまとめる。"
+    }
+  ]
+}
