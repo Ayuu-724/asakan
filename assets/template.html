@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .edition b{font-family:var(--f-num);color:var(--accent);font-weight:700}
 .badge{font-size:.7rem;font-weight:700;letter-spacing:.1em;padding:.05rem .5rem;border-radius:99px;background:var(--up-soft);color:var(--up)}
 .badge.old{background:var(--accent-soft);color:var(--muted)}
-h1{font-family:var(--f-display);font-weight:900;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.25;margin:0;text-wrap:balance}
+h1{font-family:var(--f-display);font-weight:900;font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.25;margin:0;text-wrap:balance;word-break:auto-phrase}
 .lead{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:grid;gap:.3rem}
 .lead .label{font-size:.75rem;font-weight:700;letter-spacing:.12em;color:var(--accent)}
 .lead p{margin:0;font-size:1.05rem;font-weight:500}
@@ -70,13 +70,22 @@ section{margin-top:2.2rem}
 .chip{font-size:.72rem;font-weight:700;letter-spacing:.08em;padding:.15rem .55rem;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
 .stories{display:grid;gap:.9rem}
 article{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;display:grid;gap:.5rem;min-width:0}
-article h3{font-family:var(--f-display);font-weight:700;font-size:1.12rem;line-height:1.5;margin:0;text-wrap:balance}
+article h3{font-family:var(--f-display);font-weight:700;font-size:1.12rem;line-height:1.5;margin:0;text-wrap:balance;word-break:auto-phrase}
 article p{margin:0;overflow-wrap:anywhere}
 .meta{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;font-size:.8rem;color:var(--muted)}
 .pct{font-family:var(--f-num);font-weight:700;font-size:.78rem;padding:.1rem .45rem;border-radius:6px;background:var(--accent-soft);color:var(--muted)}
 .pct.up{background:var(--up-soft);color:var(--up)} .pct.down{background:var(--down-soft);color:var(--down)}
 .gloss{font-size:.85rem;color:var(--muted);background:var(--bg);border-radius:8px;padding:.45rem .7rem}
 .caution{font-size:.8rem;color:var(--muted)}
+.links{display:grid;gap:.45rem;margin-top:.25rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.links .row{display:flex;flex-wrap:wrap;gap:.4rem .5rem;align-items:center}
+.links .lbl{font-size:.75rem;font-weight:700;color:var(--muted);min-width:5.5em}
+.links a{display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;font-weight:700;text-decoration:none;padding:.35rem .8rem;border-radius:99px;min-height:2.2rem}
+.links a::after{content:"↗";font-size:.8em}
+.links a.read{background:var(--accent);color:var(--on-accent)}
+.links a.more{background:var(--accent-soft);color:var(--accent)}
+.links a:hover,.links a:focus-visible{filter:brightness(1.08);text-decoration:underline}
+.links span.plain{font-size:.85rem;color:var(--muted)}
 
 .point{margin-top:2.6rem;background:var(--accent);color:var(--on-accent);border-radius:16px;padding:1.3rem 1.4rem;display:grid;gap:.6rem}
 .point h2{font-family:var(--f-display);font-size:1.15rem;margin:0}
@@ -203,15 +212,26 @@ footer p{margin:0}
         a.appendChild(el("p", null, st.body));
         if (st.gloss) a.appendChild(el("p", "gloss", st.gloss));
         if (st.caution) a.appendChild(el("p", "caution", st.caution));
-        if (arr(st.sources).length){
-          var src = el("div", "meta");
-          src.appendChild(el("span", null, "出典"));
-          arr(st.sources).forEach(function(x){
-            var u = safeUrl(x.url);
-            if (u){ var l = el("a", null, x.name || u); l.href = u; l.target = "_blank"; l.rel = "noopener noreferrer"; src.appendChild(l); }
-            else src.appendChild(el("span", null, x.name));
-          });
-          a.appendChild(src);
+        if (arr(st.sources).length || arr(st.more).length){
+          var links = el("div", "links");
+          var addRow = function(label, items, cls, prefix){
+            if (!arr(items).length) return;
+            var row = el("div", "row");
+            row.appendChild(el("span", "lbl", label));
+            arr(items).forEach(function(x){
+              var u = safeUrl(x.url);
+              var text = (prefix || "") + (x.name || x.label || u || "");
+              if (u){
+                var l = el("a", cls, text); l.href = u; l.target = "_blank"; l.rel = "noopener noreferrer";
+                l.setAttribute("aria-label", text + "(新しいタブで開きます)");
+                row.appendChild(l);
+              } else if (text) row.appendChild(el("span", "plain", text));
+            });
+            links.appendChild(row);
+          };
+          addRow("元の記事を読む", st.sources, "read");
+          addRow("もっとくわしく", st.more, "more");
+          a.appendChild(links);
         }
         list.appendChild(a);
       });
@@ -234,7 +254,8 @@ footer p{margin:0}
     var ft = el("footer");
     var note = "出典のページで確認できた内容だけを載せています。";
     if (hasNumbers) note = "投資の推奨ではなく、事実の報道です。数字は各出典で確認できたものだけを載せています。";
-    if (config.time) note += "毎朝 " + config.time + " ごろに新しい号が追加されます。";
+    if (config.auto === true && config.time) note += "毎朝 " + config.time + " ごろに新しい号が追加されます。";
+    note += "気になった記事は「元の記事を読む」から出典を確認できます。";
     ft.appendChild(el("p", null, note));
     if (ed.editorNote) ft.appendChild(el("p", null, "編集メモ：" + ed.editorNote));
     if (config.credit !== false){

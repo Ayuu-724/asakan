@@ -1,6 +1,6 @@
 {
   "name": "asakan",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "自分のテーマの朝刊を毎朝つくる。直近のニュースを調べ、出典を確認し、読みやすい1ページにまとめる。",
   "author": { "name": "Ayu" },
   "homepage": "https://github.com/Ayuu-724/asakan",
