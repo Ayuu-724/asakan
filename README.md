@@ -77,7 +77,7 @@ Claude デスクトップ版では、セットアップの最後に毎朝の自�
 
 「自社の業界に合わせた欄にしたい」「社内の決まった時刻に、決まった人たちへ届けたい」「競合や取引先の動きを毎朝まとめたい」といった調整や、導入のお手伝いを承っています。
 
-お問い合わせ:X の [@fvmTMduXEy89892](https://x.com/fvmTMduXEy89892) まで、DM でご連絡ください。
+お問い合わせ:[ご相談フォーム](https://docs.google.com/forms/d/e/1FAIpQLSdXavqtywZwOkFqd7VoEhqkqwRlC2duzWupyZmplvH1iNZdlw/viewform)からご連絡ください。
 
 ## 開発者向け
 
